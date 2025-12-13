@@ -23,11 +23,16 @@ h2 {
   }
 img {
   width: 100%;
-  height: 100%;
+  height: auto;
 }
 .grid {
   display: inline-grid;
   grid-template-columns: auto auto auto auto auto;;
+}
+.grid img {
+  aspect-ratio: 1;
+  width: 100%;
+  object-fit: cover;
 }
 .video-grid {
   display: grid;
@@ -158,7 +163,7 @@ For this concept, we built our designs around the song A LONG DREAM by the Korea
   </div>
 
   <div id="Activity2" class="w3-row-padding">
-    <h2>Activity 2: My Research</h2>
+    <h2>Activity 2: Building the Physical Model with Laser Cut Wood</h2>
     <div class="grid">
       <img src="images/Activity2/1.png" style="width:100%" onclick="onClick(this)" alt="Coming up with the basic structure referencing to the measurements Mikhael made.">
       <img src="images/Activity2/2.jpg" style="width:100%" onclick="onClick(this)" alt="All the pieces cut out, ready for assemble. I used wood glue as the interlocking edge is not strong enough to support and hold together.">
@@ -171,7 +176,7 @@ For this concept, we built our designs around the song A LONG DREAM by the Korea
   <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
 
   <div id="AdditionalResearch" class="w3-row-padding">
-    <h2>Additional Research or Workshops</h2>
+    <h2>Additional Activity: Group Testing & Model Refinement</h2>
     <div class="grid">
       <img src="images/AdditionalResearch/1.png" style="width:100%" onclick="onClick(this)" alt="Bre and I were playing around with the watercolour interactive visuals she is built. We have been testing around what colours works best to add more interest to this interaction, using Ramp Top and Overlaying of paper textures to stay aligned with the graphic style from the first interactive visual.">
       <img src="images/AdditionalResearch/2.png" style="width:100%" onclick="onClick(this)" alt="The drafts I made to test out the colours for the ink fall visuals using the colour scheme I've previously made">
