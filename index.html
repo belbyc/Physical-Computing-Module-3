@@ -29,6 +29,13 @@ img {
   display: inline-grid;
   grid-template-columns: auto auto auto auto auto;;
 }
+.video-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  width: 100%;
+  margin-bottom: 20px;
+}
 .w3-half img{
   margin-bottom:-6px;
   margin-top:16px;
@@ -142,22 +149,22 @@ For this concept, we built our designs around the song A LONG DREAM by the Korea
   <div id="Activity1" >
     <h2>Activity 1: Preparing Assets for TouchDesigner Interactions</h2>
     <div class="grid">
-      <img src="images/Activity1/1.png" style="width:100%" onclick="onClick(this)" alt="test1Lorem ipsum dolor sit amet, consectetur adipiscing elit test1Lorem ipsum dolor sit amet, consectetur adipiscing elit <a href='https://www.youtube.com/embed/tgbNymZ7vqY' target='_blank'><p>Project Video Link</p></a>"> 
-      <img src="images/Activity1/2.png" style="width:100%" onclick="onClick(this)" alt="test2Lorem ipsum dolor sit amet, consectetur adipiscing elit <div class='container'><iframe class='responsive-iframe' src='https://www.youtube.com/embed/tgbNymZ7vqY'></iframe></div>">
-      <img src="images/Activity1/3.png" style="width:100%" onclick="onClick(this)" alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit">
-      <img src="images/Activity1/4.png" style="width:100%" onclick="onClick(this)" alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit">
-      <img src="images/Activity1/5.png" style="width:100%" onclick="onClick(this)" alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit">
+      <img src="images/Activity1/1.png" style="width:100%" onclick="onClick(this)" alt="I completed and prepared the files Bre needed for creating the Particles GPU Hidden Message interaction in Ai."> 
+      <img src="images/Activity1/2.png" style="width:100%" onclick="onClick(this)" alt="I have gone back to my song analysis and picked out the main messages from the song that is suited for the interaction.">
+      <img src="images/Activity1/3.png" style="width:100%" onclick="onClick(this)" alt="I went through some tutorials to better understand the context of what Bre & Mikhael are working on with the technical system. This one is for Particles GPU.">
+      <img src="images/Activity1/4.png" style="width:100%" onclick="onClick(this)" alt="I have experimented with some possibilities of how the text message should behave in the interaction rather than leaving it static.">
+      <img src="images/Activity1/5.png" style="width:100%" onclick="onClick(this)" alt="The result is not the most ideal to be incorporated the moving particles, however it was a good exploration for building more understanding about TouchDesigner.">
     </div>
   </div>
 
   <div id="Activity2" class="w3-row-padding">
     <h2>Activity 2: My Research</h2>
     <div class="grid">
-      <img src="images/Activity2/happy.png" style="width:100%" onclick="onClick(this)" alt="test2Lorem ipsum dolor sit amet, consectetur adipiscing elit">
-      <img src="images/Activity2/happy.png" style="width:100%" onclick="onClick(this)" alt="test3Lorem ipsum dolor sit amet, consectetur adipiscing elit">
-      <img src="images/Activity2/happy.png" style="width:100%" onclick="onClick(this)" alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit">
-      <img src="images/Activity2/happy.png" style="width:100%" onclick="onClick(this)" alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit">
-      <img src="images/Activity2/happy.png" style="width:100%" onclick="onClick(this)" alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit">
+      <img src="images/Activity2/1.png" style="width:100%" onclick="onClick(this)" alt="test2Lorem ipsum dolor sit amet, consectetur adipiscing elit">
+      <img src="images/Activity2/2.jpg" style="width:100%" onclick="onClick(this)" alt="test3Lorem ipsum dolor sit amet, consectetur adipiscing elit">
+      <img src="images/Activity2/3.jpg" style="width:100%" onclick="onClick(this)" alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit">
+      <img src="images/Activity2/4.png" style="width:100%" onclick="onClick(this)" alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit">
+      <img src="images/Activity2/5.jpg" style="width:100%" onclick="onClick(this)" alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit">
     </div>
   </div>
 
@@ -166,23 +173,26 @@ For this concept, we built our designs around the song A LONG DREAM by the Korea
   <div id="AdditionalResearch" class="w3-row-padding">
     <h2>Additional Research or Workshops</h2>
     <div class="grid">
-      <img src="images/AdditionalResearch/happy.png" style="width:100%" onclick="onClick(this)" alt="test2Lorem ipsum dolor sit amet, consectetur adipiscing elit">
-      <img src="images/AdditionalResearch/happy.png" style="width:100%" onclick="onClick(this)" alt="test3Lorem ipsum dolor sit amet, consectetur adipiscing elit">
-      <img src="images/AdditionalResearch/happy.png" style="width:100%" onclick="onClick(this)" alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit">
-      <img src="images/AdditionalResearch/happy.png" style="width:100%" onclick="onClick(this)" alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit">
-      <img src="images/AdditionalResearch/happy.png" style="width:100%" onclick="onClick(this)" alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit">
+      <img src="images/AdditionalResearch/1.png" style="width:100%" onclick="onClick(this)" alt="test2Lorem ipsum dolor sit amet, consectetur adipiscing elit">
+      <img src="images/AdditionalResearch/2.png" style="width:100%" onclick="onClick(this)" alt="test3Lorem ipsum dolor sit amet, consectetur adipiscing elit">
+      <img src="images/AdditionalResearch/3.jpg" style="width:100%" onclick="onClick(this)" alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit">
+      <img src="images/AdditionalResearch/4.png" style="width:100%" onclick="onClick(this)" alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit">
+      <img src="images/AdditionalResearch/5.jpg" style="width:100%" onclick="onClick(this)" alt="Lorem ipsum dolor sit amet, consectetur adipiscing elit">
     </div>
   </div>
 
   <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
   <!-- Boilerplate -->
   <div id="Project2" class="w3-container" style="margin-top:75px">
-    <h1 class="w3-xxxlarge w3-text-red"><b>Project 2</b></h1>
+    <h1 class="w3-xxxlarge w3-text-red"><b>Final Designs</b></h1>
     <hr style="width:50px;border:5px solid red" class="w3-round">
-    <h2>Project 3 Final Prototype</h2>
-    <p>PLACEHOLDER TEXT, put a description here or you will lose grades
-    </p>
-    <img src="images/final/happy.png" style="width:100%" onclick="onClick(this)" alt="test2Lorem ipsum dolor sit amet, consectetur adipiscing elit">
+    <h2>Final Prototypes & Demo</h2>
+    <p>The final prototypes consists of two distinct interactive visuals that are both audio & motion reactive through TouchDesigner and Kinect sensor. Both visuals are curated & designed to fit the theme of the song: A Long Dream by SE SO NEON.</p>
+    <div class="video-grid">
+      <div class="container"><iframe class="responsive-iframe" src="https://www.youtube.com/embed/3RTljohANFA"></iframe></div>
+      <div class="container"><iframe class="responsive-iframe" src="https://www.youtube.com/embed/tAaCX7Dpq-M"></iframe></div>
+    </div>
+    <img src="images/final/3.jpg" style="width:100%" onclick="onClick(this)" alt="Physical Model">
   </div>
   
    <!-- Modal for full size images on click-->
